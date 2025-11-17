@@ -1,0 +1,29 @@
+body {
+    background-color: #dadada;
+}
+
+span {
+    display: block;
+    margin-bottom: 20px;
+}
+
+.container-md {
+    border: 1px solid #8080805b;
+    box-shadow: 1px 1px 5px #0000003b;
+    border-radius: 20px;
+    padding: 10px;
+    margin: auto;
+}
+
+.container-sm {
+    border: 1px solid #8080805b;
+    box-shadow: 1px 1px 5px #0000003b;
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+#spinner {
+    display: none;
+    margin: auto;
+}

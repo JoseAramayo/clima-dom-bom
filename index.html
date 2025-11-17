@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima-DOM-BOM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container-md text-center mt-5">
+        <h1 class="display-5">Clima-DOM-BOM</h1>
+
+        <div class="spinner-border" role="status" id="spinner">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+
+        <div class=".container-md" id="card">
+            <h3>Ciudad</h3>
+            <span id="spanCiudad">Obteniendo datos...</span>
+            <h4>Temperatura</h4>
+            <span id="spanTemperatura">Obteniendo datos...</span>
+            <h5>Estado</h5>
+            <span id="spanEstado">Obteniendo datos...</span>
+        </div>
+
+        <div>
+            <button type="button" class="btn btn-primary" id="BtnActualizar">Actualizar</button>
+            <button type="button" class="btn btn-warning" id="btnRecargar">Recargar</button>
+            <button type="button" class="btn btn-secondary" id="btnIntercalar">Iniciar</button>
+        </div>
+        <div class="container-sm ">
+            <h5>Última actualización:<span id="spanUltimaActualizacion">Obteniendo datos...</span></h5>
+        </div>
+    </div>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
