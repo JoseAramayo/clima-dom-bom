@@ -56,8 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
     card.style.display = 'none';
 
     // LocalStorage
-    let clima = JSON.parse(localStorage.getItem("clima")) || { fecha: '' }
-        (clima);
+    let clima = JSON.parse(localStorage.getItem("clima")) || { fecha: '' };
 
     // funciones
     function actualizar() {
